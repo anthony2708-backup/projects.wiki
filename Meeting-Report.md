@@ -6,7 +6,7 @@
 - Live-score (lịch thi đấu, thông tin và bảng tỷ số + bảng điểm trực tiếp)
 - Highlight clip (không bắt buộc)
 
-## User:
+## User
 - Multi cups
 - Đăng ký:
    - Gửi danh sách thành viên. Kiểm tra tính hợp lệ của các thành viên trong danh sách (số lượng, đối tượng, độ tuổi)
@@ -15,7 +15,7 @@
 - Đăng ký danh sách thi đấu: Số lượng cầu thủ (Chính, dự bị, không thi đấu)
 - Xem được: Danh sách, lịch thi đấu theo từng đội, xem bảng tổng sắp, xem danh sách cầu thủ.
 
-## ADMIN:
+## ADMIN
 - Sign-in (Multi-user) --> Database???
 - Số lượng: Không giới hạn về đăng ký, có giới hạn về số lượng. (Initial Set-up, Recommendation)
 - Thể thức thi đấu: Vòng bảng --> đấu loại trực tiếp (Cup)
