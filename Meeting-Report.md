@@ -1,6 +1,11 @@
-# Biên bản họp ngày 19/10/2021
+# Biên bản họp ngày 31/10/2021
 
-**Ban tổ chức thi đấu thể thao (Cúp --> Đấu loại trực tiếp, Thể thức giống FIFA World Cup, AFC Asian Cup, AFF Suzuki Cup)**
+**Ban tổ chức thi đấu bóng đá (Cúp --> Đấu loại trực tiếp, Thể thức giống FIFA World Cup, AFC Asian Cup, AFF Suzuki Cup)**
+
+## Yêu cầu kỹ thuật:
+- Các phân công chuyên môn: Tìm hiểu BE trong 1.5 tuần, FE trong 2 tuần. Sau đó tiến hành thực hiện lập tức.
+- Làm song song báo cáo số 1 cùng thời điểm tìm hiểu theo lịch trên Notion.
+- Chốt CN, 8h tối hằng tuần tiến hành báo cáo tiến độ.
 
 ## Guest
 - Live-score (lịch thi đấu, thông tin và bảng tỷ số + bảng điểm trực tiếp)
